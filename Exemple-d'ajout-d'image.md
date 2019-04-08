@@ -1,0 +1,1 @@
+![Mon texte alternatif](https://github.com/Kercode/tutti_gruppi/blob/master/.wiki/board-screenshot-1.jpg)
